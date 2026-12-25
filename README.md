@@ -24,9 +24,13 @@
 
 这不是官方雅思词表。释义、例句和插画多由 AI 生成，发音为合成语音，虽经多轮检查，仍可能有错，欢迎提 issue。
 
-## 署名
+## 许可与署名
+
+本卡组采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)：可以自由分享和修改，但须署名，且不得用于商业用途。
+
+以下第三方素材不受上述许可限制，仍按各自的许可使用：
 
 - 约 5,171 词的释义、例句、插画和录音来自 [词光 Word Atlas](https://github.com/designfuchen/word-atlas)，Word Atlas contributors，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，有修改。
-- 其余部分配图来自维基共享资源，作者与授权见 [image_credits.csv](image_credits.csv)。
+- 部分配图来自维基共享资源，作者与授权见 [image_credits.csv](image_credits.csv)，有缩放，个别有裁剪。
 
 转载或改编请保留以上署名。
